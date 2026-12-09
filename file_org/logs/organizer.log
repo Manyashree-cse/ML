@@ -1,0 +1,10 @@
+2026-12-09 11:31:28,338 - INFO - Scan completed. Files: 0. Duplicate groups: 0. Dry run: True
+2026-12-09 11:39:38,351 - INFO - Scan completed. Files: 7. Duplicate groups: 1. Dry run: True
+2026-12-09 11:40:27,159 - INFO - Scan completed. Files: 7. Duplicate groups: 1. Dry run: False
+2026-12-09 11:45:40,213 - INFO - Scan completed. Files: 0. Duplicate groups: 1. Dry run: True
+2026-12-09 11:45:44,434 - INFO - Scan completed. Files: 0. Duplicate groups: 1. Dry run: False
+2026-12-09 11:46:31,320 - INFO - Scan completed. Files: 1. Duplicate groups: 0. Dry run: False
+2026-12-09 12:34:51,936 - INFO - Scan completed. Files: 0. Duplicate groups: 0. Dry run: False
+2026-12-09 13:06:26,350 - INFO - Scan completed. Files: 1. Duplicate groups: 0. Dry run: True
+2026-12-09 13:06:52,796 - INFO - Scan completed. Files: 3. Duplicate groups: 0. Dry run: True
+2026-12-09 13:07:13,864 - INFO - Scan completed. Files: 3. Duplicate groups: 0. Dry run: False
